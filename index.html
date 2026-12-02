@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Data Engineer on Snowflake | Wave IT Labs</title>
+  <meta name="description" content="A hands-on, project-based program for experienced SQL and database professionals to transition into modern cloud data engineering with AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- SVG symbol sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-snow" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><g id="snow-arm"><path d="M24 17V4M18.5 8.5L24 13l5.5-4.5"/></g><g transform="rotate(60 24 24)"><path d="M24 17V4M18.5 8.5L24 13l5.5-4.5"/></g><g transform="rotate(120 24 24)"><path d="M24 17V4M18.5 8.5L24 13l5.5-4.5"/></g><g transform="rotate(180 24 24)"><path d="M24 17V4M18.5 8.5L24 13l5.5-4.5"/></g><g transform="rotate(240 24 24)"><path d="M24 17V4M18.5 8.5L24 13l5.5-4.5"/></g><g transform="rotate(300 24 24)"><path d="M24 17V4M18.5 8.5L24 13l5.5-4.5"/></g><path d="M24 19.5l4.5 4.5-4.5 4.5-4.5-4.5z" stroke-width="3"/></g></symbol>
+      <symbol id="i-dbt" viewBox="0 0 48 48">
+        <path fill="#FF694B" d="M43.6 4.4c1.3 1.2 2.1 3 2 4.8-.1 1.6-.7 3.2-1.8 4.4l-9.6 11.3c-.5.6-.5 1.5 0 2.1L43.8 38c1.2 1.4 1.8 3.3 1.6 5.1-.2 1.5-.9 2.8-2.1 3.7-1.8 1.4-4.4 1.6-6.4.4L27.6 41l-.6-.4c-1.9-1.1-4.2-1.1-6 0L11 46.8c-2 1.2-4.5 1-6.3-.4-1.2-.9-2-2.3-2.1-3.8-.2-1.8.4-3.6 1.6-5l9.6-11.4c.5-.6.5-1.5 0-2.1L4.2 13C3 11.6 2.4 9.8 2.6 8 2.8 6.5 3.6 5.2 4.7 4.3c1.8-1.4 4.4-1.6 6.4-.4l9.5 5.6c2.1 1.2 4.6 1.2 6.7 0l9.5-5.6c2.1-1.2 4.8-1 6.6.5z"/>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#7ED957"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#0B1E3F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Wave IT Labs home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 32"><path d="M2 6l10 20L22 6l10 20L42 6" fill="none" stroke="url(#wave-g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="wave-g" x1="0" x2="1"><stop offset="0" stop-color="#2D8CFF"/><stop offset="1" stop-color="#7ED957"/></linearGradient></defs></svg>
+        </span>
+        <span class="brand-text">
+          <strong>Wave IT Labs</strong>
+          <small>LEARN TODAY LEAD TOMORROW</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#program">Program</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#projects">Projects</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#book" class="btn btn-lime btn-sm nav-cta">Book Technical Screening <svg class="ico"><use href="#i-arrow"/></svg></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero dark" id="program">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <h1>You don’t need to start over.<br />Move what you know to<br /><span class="lime">the cloud.</span></h1>
+          <h2 class="hero-sub">AI Data Engineer on Snowflake</h2>
+          <p class="hero-lead">A hands-on, project-based program for experienced SQL and database professionals to transition into modern cloud data engineering with AI.</p>
+
+          <ul class="hero-stats">
+            <li>
+              <svg viewBox="0 0 24 24" class="stat-ico"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div><strong>6 Weeks</strong><span>Live Online</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" class="stat-ico"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <div><strong>240 Hours</strong><span>Mostly Hands-on</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" class="stat-ico"><ellipse cx="12" cy="5.5" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <div><strong>50M-Row</strong><span>Migration Capstone</span></div>
+            </li>
+          </ul>
+
+          <a href="#book" class="btn btn-lime btn-lg">Book a 45-minute Technical Screening <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="cloud">
+            <svg viewBox="0 0 400 230" class="cloud-shape">
+              <defs>
+                <linearGradient id="cloud-g" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#3FA9FF" stop-opacity=".55"/>
+                  <stop offset="1" stop-color="#0B3B8C" stop-opacity=".35"/>
+                </linearGradient>
+              </defs>
+              <path d="M95 210h220a75 75 0 0 0 10-149A95 95 0 0 0 148 45 68 68 0 0 0 95 210z" fill="url(#cloud-g)" stroke="#7CC6FF" stroke-width="3"/>
+            </svg>
+            <div class="cloud-logo"><svg class="snow"><use href="#i-snow"/></svg><span>snowflake</span></div>
+          </div>
+          <div class="tiles">
+            <div class="tile"><svg><use href="#i-dbt"/></svg><span>dbt</span></div>
+            <div class="tile"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7L12 2zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z" fill="#B48CFF"/></svg><span>Cortex AI</span></div>
+            <div class="tile"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3" fill="none" stroke="#7CC6FF" stroke-width="1.8"/><circle cx="9" cy="13" r="1.6" fill="#7CC6FF"/><circle cx="15" cy="13" r="1.6" fill="#7CC6FF"/><path d="M12 3v4M2 12v3M22 12v3" stroke="#7CC6FF" stroke-width="1.8" stroke-linecap="round"/></svg><span>AI Agents</span></div>
+          </div>
+          <div class="platform"></div>
+        </div>
+      </div>
+
+      <!-- Legacy → AI-ready diagram -->
+      <div class="container">
+        <div class="flow-card reveal" id="projects">
+          <h3>From Legacy Databases to an AI-Ready Data Platform</h3>
+          <div class="flow">
+            <div class="flow-legacy">
+              <p class="flow-title">Legacy Systems<small>(Your Current Skills)</small></p>
+              <div class="legacy-logos">
+                <span class="logo-oracle">ORACLE</span>
+                <span class="logo-sql"><small>Microsoft</small>SQL Server</span>
+                <span class="logo-tera">teradata.</span>
+              </div>
+            </div>
+            <div class="flow-arrow"><i></i></div>
+            <div class="flow-snow">
+              <svg class="snow"><use href="#i-snow"/></svg>
+              <span>snowflake</span>
+            </div>
+            <div class="flow-arrow"><i></i></div>
+            <div class="flow-dbt">
+              <svg><use href="#i-dbt"/></svg>
+              <span>dbt</span>
+            </div>
+            <div class="flow-arrow"><i></i></div>
+            <div class="flow-ai">
+              <p class="flow-title ai"><span class="ai-badge">AI</span> AI Layer</p>
+              <ul>
+                <li><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Semantic Views</li>
+                <li><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Cortex Analyst</li>
+                <li><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="13" r="1.5" fill="currentColor"/><circle cx="15" cy="13" r="1.5" fill="currentColor"/><path d="M12 3v4" stroke="currentColor" stroke-width="1.8"/></svg>Cortex Agents</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT YOU'LL BUILD ================= -->
+    <section class="section light" id="curriculum">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>What You’ll Build and Learn</h2>
+          <p>A practical, end-to-end learning experience to migrate, modernize and build AI-powered data solutions on Snowflake.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <div class="f-ico blue"><svg><use href="#i-snow"/></svg></div>
+            <div><h3>Snowflake Platform</h3><p>Architecture, data modeling, performance and cost</p></div>
+          </article>
+          <article class="feature reveal">
+            <div class="f-ico blue"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><h3>Data Pipelines &amp; Transformation</h3><p>Build and orchestrate pipelines with dbt and Airflow</p></div>
+          </article>
+          <article class="feature reveal">
+            <div class="f-ico blue"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 16v-6M9.5 12.5L12 10l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><h3>Data Migration</h3><p>Migrate a 50M-row data warehouse end to end (Oracle/SQL Server)</p></div>
+          </article>
+          <article class="feature reveal">
+            <div class="f-ico blue"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <div><h3>AI with Snowflake Cortex</h3><p>Work with Cortex Analyst, Cortex Agents and Semantic Views</p></div>
+          </article>
+          <article class="feature reveal">
+            <div class="f-ico blue"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="2.5" width="6" height="6" rx="1.5"/><rect x="2.5" y="9" width="6" height="6" rx="1.5"/><rect x="15.5" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="15.5" width="6" height="6" rx="1.5"/></g></svg></div>
+            <div><h3>Modern Data Stack</h3><p>Integrate with Kafka, Iceberg and Streamlit</p></div>
+          </article>
+          <article class="feature reveal">
+            <div class="f-ico green"><svg viewBox="0 0 24 24"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6l8-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><h3>Real-World Readiness</h3><p>Testing, validation, cost optimization and production best practices</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY NOW (page 2 starts) ================= -->
+    <section class="section dark why" id="why">
+      <div class="container">
+        <div class="section-head reveal"><h2>Why Learn This Now?</h2></div>
+        <div class="why-grid">
+          <div class="why-item reveal">
+            <svg viewBox="0 0 24 24" class="why-ico"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 16v-6M9.5 12.5L12 10l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>High Market Demand</h3>
+            <p>Organizations across industries are moving to Snowflake and modern data platforms.</p>
+          </div>
+          <div class="why-item reveal">
+            <svg viewBox="0 0 24 24" class="why-ico"><path d="M4 20V14M10 20V9M16 20v-8M22 20H2M4 9l6-5 5 4 6-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Leverage Existing Skills</h3>
+            <p>Build on your SQL and database experience instead of starting over.</p>
+          </div>
+          <div class="why-item reveal">
+            <svg viewBox="0 0 24 24" class="why-ico"><rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="12" y="14.5" text-anchor="middle" font-size="6.5" font-weight="700" fill="currentColor" font-family="Inter,sans-serif">AI</text><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <h3>AI-Ready Data Skills</h3>
+            <p>Learn to work with data, pipelines and AI on a unified platform that’s widely adopted.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section class="section light" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Your 6-Week Journey</h2>
+          <p>A structured, hands-on program that takes you from foundations to an AI-powered data solution.</p>
+        </div>
+        <ol class="journey reveal">
+          <li><strong>Week 1</strong><span>Snowflake Foundations</span></li>
+          <li><strong>Week 2</strong><span>Migration &amp; Reconciliation</span></li>
+          <li><strong>Week 3</strong><span>dbt &amp; Data Modeling</span></li>
+          <li><strong>Week 4</strong><span>Pipelines &amp; Production</span></li>
+          <li><strong>Week 5</strong><span>AI with Cortex &amp; Agents</span></li>
+          <li><strong>Week 6</strong><span>Validation, Cost &amp; Readiness</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= FOR YOU ================= -->
+    <section class="section light for-you">
+      <div class="container for-grid">
+        <div class="for-left reveal">
+          <h2>Is This Program for You?</h2>
+          <svg class="illus" viewBox="0 0 260 150" aria-hidden="true">
+            <ellipse cx="130" cy="140" rx="110" ry="8" fill="#DCE8F8"/>
+            <rect x="60" y="112" width="160" height="8" rx="3" fill="#0B1E3F"/>
+            <circle cx="108" cy="42" r="20" fill="#F2C9A5"/>
+            <path d="M88 40c0-16 12-24 22-24s20 6 20 18c-6-6-14-6-20-4-6 2-12 4-22 10z" fill="#0B1E3F"/>
+            <rect x="96" y="40" width="26" height="8" rx="3" fill="none" stroke="#0B1E3F" stroke-width="2.5"/>
+            <path d="M70 112c0-32 16-48 38-48s38 16 38 48z" fill="#1F6FEB"/>
+            <path d="M120 84l40 20" stroke="#F2C9A5" stroke-width="9" stroke-linecap="round"/>
+            <path d="M150 64h60l-12 48h-58z" fill="#C9D6EA"/>
+            <circle cx="177" cy="88" r="5" fill="#fff"/>
+          </svg>
+        </div>
+        <ul class="checklist reveal">
+          <li><svg><use href="#i-check"/></svg><span>3+ years of production SQL experience (PL/SQL or T-SQL)</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Experience with Oracle, SQL Server, Teradata, ETL or DBA is a plus</span></li>
+          <li><svg><use href="#i-check"/></svg><span>A strong interest in cloud data, modern data platforms and AI-powered solutions</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section dark" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal"><h2>What Our Learners Say</h2></div>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote>“The program helped me transition from a traditional SQL role to a cloud data role with Snowflake and dbt. The hands-on migration project was the biggest value.”</blockquote>
+            <figcaption><span class="avatar" style="--h:210">RM</span><div><strong>Rakesh M.</strong><small>Data Engineer</small></div></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“I had strong SQL experience, but no exposure to Snowflake. The structured sessions and real project made it easy to learn and apply the concepts.”</blockquote>
+            <figcaption><span class="avatar" style="--h:330">SK</span><div><strong>Sreeja K.</strong><small>ETL Developer</small></div></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“The AI part with Cortex was really interesting. It showed me how we can build smarter data solutions on Snowflake, not just run queries.”</blockquote>
+            <figcaption><span class="avatar" style="--h:150">VP</span><div><strong>Vikram P.</strong><small>Database Engineer</small></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section light" id="faq">
+      <div class="container">
+        <div class="section-head reveal"><h2>Frequently Asked Questions</h2></div>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Who is this program for?<svg><use href="#i-chev"/></svg></button>
+            <div class="faq-a"><p>Experienced SQL and database professionals — developers, ETL engineers and DBAs — who want to move into cloud data engineering on Snowflake with AI.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Do I need prior Snowflake experience?<svg><use href="#i-chev"/></svg></button>
+            <div class="faq-a"><p>No. We start with Snowflake foundations in Week 1. Strong SQL is what matters most.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">What are the prerequisites?<svg><use href="#i-chev"/></svg></button>
+            <div class="faq-a"><p>3+ years of production SQL (PL/SQL or T-SQL). Experience with Oracle, SQL Server, Teradata, ETL or DBA work is a plus.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">What tools and technologies will be covered?<svg><use href="#i-chev"/></svg></button>
+            <div class="faq-a"><p>Snowflake, dbt, Airflow, Snowflake Cortex (Analyst, Agents, Semantic Views), Kafka, Iceberg and Streamlit.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Is this a live program or recorded?<svg><use href="#i-chev"/></svg></button>
+            <div class="faq-a"><p>It’s a 6-week live online program, with sessions and hands-on labs throughout.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">Will there be hands-on labs and projects?<svg><use href="#i-chev"/></svg></button>
+            <div class="faq-a"><p>Yes — around 240 hours, mostly hands-on, ending with a 50M-row data warehouse migration capstone.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">What will I build in the program?<svg><use href="#i-chev"/></svg></button>
+            <div class="faq-a"><p>An end-to-end migration from Oracle/SQL Server to Snowflake, dbt models and pipelines, and an AI layer using Cortex Analyst and Cortex Agents.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">How do I get started?<svg><use href="#i-chev"/></svg></button>
+            <div class="faq-a"><p>Book a 45-minute technical screening. We’ll review your background and confirm the program is the right fit.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section light cta-wrap" id="book">
+      <div class="container">
+        <div class="cta-band reveal">
+          <a href="#top" class="brand" aria-label="Wave IT Labs">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 32"><path d="M2 6l10 20L22 6l10 20L42 6" fill="none" stroke="url(#wave-g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="brand-text"><strong>Wave IT Labs</strong><small>LEARN TODAY LEAD TOMORROW</small></span>
+          </a>
+          <p class="cta-text">Take the next step in your data career.<br /><strong>Book your 45-minute technical screening today!</strong></p>
+          <a href="mailto:?subject=Technical%20Screening" class="btn btn-lime">Book Technical Screening <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Wave IT Labs. All rights reserved.</div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-chev"/></svg></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
